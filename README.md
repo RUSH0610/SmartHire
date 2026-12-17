@@ -225,7 +225,7 @@ POST /api/candidate/apply
 Candidate Service
     │
     ▼
-Kafka Topic : arshdeep
+Kafka Topic : rushabh
     │
     ├──────────────► AI Screening Service
     │                       │
@@ -562,7 +562,7 @@ Candidate
 Candidate Service
     │
     ▼
-Kafka Topic (arshdeep)
+Kafka Topic (rushabh)
     │
     ├──────────────► AI Screening Service
     │                      │
